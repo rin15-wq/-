@@ -1,0 +1,6 @@
+{
+  "name": "خطوه",
+  "description": "تطبيق تتبع العادات اليومية ومؤقت التركيز الذكي مع إحصائيات الإنجاز المحلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
